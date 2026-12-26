@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">JMD Algo</string>
+    <string name="company_name_styled">JMD Sparv Technologies</string>
+    <string name="tagline">Next-Gen Algorithms. Next-Level Trading.</string>
+    <string name="powered_by">Powered by JMD Sparv Technologies</string>
+    <string name="website_url_label">Website URL</string>
+    <string name="website_url_hint_sub">Enter the URL of your website</string>
+    <string name="website_url_placeholder">https://www.example.com</string>
+    <string name="enable_notification_forwarding">Enable Notification Forwarding</string>
+    <string name="target_package_hint">Target App Package Name (e.g., com.target.app)</string>
+    <string name="forward_url_hint">HTTP GET Endpoint URL (e.g., https://api.site.com/hook)</string>
+    <string name="go_button">GO</string>
+    <string name="error_invalid_url">Please enter a valid website URL</string>
+    <string name="error_forward_url_required">Please enter an HTTP GET Endpoint URL</string>
+    <string name="enable_notification_access_hint">Please enable Notification Access for JMD Algo</string>
+</resources>
