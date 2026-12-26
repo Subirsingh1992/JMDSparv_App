@@ -16,8 +16,8 @@
 
         <ImageView
             android:id="@+id/ivLogo"
-            android:layout_width="112dp"
-            android:layout_height="112dp"
+            android:layout_width="116dp"
+            android:layout_height="116dp"
             android:contentDescription="@string/app_name"
             android:src="@drawable/ic_jmd_logo"
             app:layout_constraintEnd_toEndOf="parent"
@@ -59,7 +59,7 @@
             android:layout_marginTop="24dp"
             app:cardBackgroundColor="@color/card_white"
             app:cardCornerRadius="24dp"
-            app:cardElevation="8dp"
+            app:cardElevation="10dp"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/tvTagline">

@@ -1,8 +1,49 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shape xmlns:android="http://schemas.android.com/apk/res/android">
-    <gradient
-        android:angle="270"
-        android:startColor="#EBF4FF"
-        android:centerColor="#F7FAFF"
-        android:endColor="#DCEEFF" />
-</shape>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FFFFFF"
+                android:centerColor="#EAF4FF"
+                android:endColor="#CFE6FF" />
+        </shape>
+    </item>
+    <item>
+        <vector
+            android:width="1080dp"
+            android:height="1920dp"
+            android:viewportWidth="1080"
+            android:viewportHeight="1920">
+            <!-- Top soft blue dots & diagonal accents -->
+            <path
+                android:fillColor="#264EA8FF"
+                android:pathData="M40,90 L260,0 L310,0 L40,140 Z" />
+            <path
+                android:fillColor="#1F60B5FF"
+                android:pathData="M740,0 L1080,170 L1080,220 L690,0 Z" />
+            <path
+                android:fillColor="#337CC4FF"
+                android:pathData="M65,180 A10,10 0 1,1 85,180 A10,10 0 1,1 65,180 Z M120,150 A10,10 0 1,1 140,150 A10,10 0 1,1 120,150 Z M175,120 A10,10 0 1,1 195,120 A10,10 0 1,1 175,120 Z M65,235 A10,10 0 1,1 85,235 A10,10 0 1,1 65,235 Z M120,205 A10,10 0 1,1 140,205 A10,10 0 1,1 120,205 Z" />
+            <!-- Light-blue candlestick chart & upward trend arrow -->
+            <path
+                android:fillColor="#262B85E8"
+                android:pathData="M760,340 L788,340 L788,480 L760,480 Z M830,270 L858,270 L858,460 L830,460 Z M900,210 L928,210 L928,430 L900,430 Z M970,150 L998,150 L998,390 L970,390 Z" />
+            <path
+                android:strokeColor="#4D1E78E8"
+                android:strokeWidth="8"
+                android:strokeLineCap="round"
+                android:pathData="M710,510 L990,230 L990,305 M990,230 L915,230" />
+            <!-- Multi-layer blue flowing waves at bottom -->
+            <path
+                android:fillColor="#3366B2FF"
+                android:pathData="M0,1560 C260,1450 540,1680 1080,1510 L1080,1920 L0,1920 Z" />
+            <path
+                android:fillColor="#881D78E8"
+                android:pathData="M0,1650 C320,1550 670,1780 1080,1620 L1080,1920 L0,1920 Z" />
+            <path
+                android:fillColor="#CC005CE6"
+                android:pathData="M0,1745 C360,1670 720,1850 1080,1725 L1080,1920 L0,1920 Z" />
+        </vector>
+    </item>
+</layer-list>
