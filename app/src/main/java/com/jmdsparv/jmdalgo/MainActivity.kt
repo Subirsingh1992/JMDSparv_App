@@ -2,8 +2,16 @@ package com.jmdsparv.jmdalgo
 
 import android.content.ComponentName
 import android.content.Intent
+import android.graphics.Color
+import android.graphics.LinearGradient
+import android.graphics.Shader
 import android.os.Bundle
 import android.provider.Settings
+import android.text.SpannableString
+import android.text.Spanned
+import android.text.style.ForegroundColorSpan
+import android.text.style.StyleSpan
+import android.graphics.Typeface
 import android.view.View
 import android.webkit.URLUtil
 import android.widget.Toast
@@ -37,6 +45,8 @@ class MainActivity : AppCompatActivity() {
             view.setPadding(bars.left, bars.top, bars.right, bars.bottom)
             insets
         }
+
+        styleCompanyTexts()
 
         binding.cbNotifForwarding.isChecked = false
         binding.groupNotifInputs.visibility = View.GONE
@@ -85,6 +95,69 @@ class MainActivity : AppCompatActivity() {
 
             openWebView(normalizedUrl)
             finish()
+        }
+    }
+
+    private fun styleCompanyTexts() {
+        val fullTitle = "JMD Sparv Technologies"
+        val titleSpan = SpannableString(fullTitle)
+        val sparvStart = fullTitle.indexOf("Sparv")
+        if (sparvStart >= 0) {
+            titleSpan.setSpan(
+                ForegroundColorSpan(Color.parseColor("#0B2344")),
+                0,
+                sparvStart,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+            titleSpan.setSpan(
+                ForegroundColorSpan(Color.parseColor("#0077FF")),
+                sparvStart,
+                fullTitle.length,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+            titleSpan.setSpan(
+                StyleSpan(Typeface.BOLD_ITALIC),
+                sparvStart,
+                fullTitle.length,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+        }
+        binding.tvCompanyName.text = titleSpan
+
+        val footerFull = "Powered by JMD Sparv Technologies"
+        val footerSpan = SpannableString(footerFull)
+        val jmdStart = footerFull.indexOf("JMD")
+        if (jmdStart >= 0) {
+            footerSpan.setSpan(
+                ForegroundColorSpan(Color.parseColor("#0077FF")),
+                jmdStart,
+                footerFull.length,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+            footerSpan.setSpan(
+                StyleSpan(Typeface.BOLD_ITALIC),
+                jmdStart,
+                footerFull.length,
+                Spanned.SPAN_EXCLUSIVE_EXCLUSIVE
+            )
+        }
+        binding.tvFooter.text = footerSpan
+
+        binding.btnGo.post {
+            val w = binding.btnGo.width.toFloat()
+            if (w > 0f) {
+                binding.btnGo.paint.shader = LinearGradient(
+                    0f, 0f, w, 0f,
+                    intArrayOf(
+                        Color.parseColor("#00A8FF"),
+                        Color.parseColor("#0077FF"),
+                        Color.parseColor("#0047CC")
+                    ),
+                    null,
+                    Shader.TileMode.CLAMP
+                )
+                binding.btnGo.invalidate()
+            }
         }
     }
 

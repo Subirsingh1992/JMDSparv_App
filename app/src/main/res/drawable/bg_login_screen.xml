@@ -15,35 +15,40 @@
             android:height="1920dp"
             android:viewportWidth="1080"
             android:viewportHeight="1920">
-            <!-- Top soft blue dots & diagonal accents -->
+            <!-- Top soft diagonal bands & dot matrix -->
             <path
-                android:fillColor="#264EA8FF"
-                android:pathData="M40,90 L260,0 L310,0 L40,140 Z" />
+                android:fillColor="#1E5AA8FF"
+                android:pathData="M0,0 L480,0 L0,430 Z" />
             <path
-                android:fillColor="#1F60B5FF"
-                android:pathData="M740,0 L1080,170 L1080,220 L690,0 Z" />
+                android:fillColor="#1A3D8BFF"
+                android:pathData="M620,0 L1080,0 L1080,360 Z" />
             <path
-                android:fillColor="#337CC4FF"
-                android:pathData="M65,180 A10,10 0 1,1 85,180 A10,10 0 1,1 65,180 Z M120,150 A10,10 0 1,1 140,150 A10,10 0 1,1 120,150 Z M175,120 A10,10 0 1,1 195,120 A10,10 0 1,1 175,120 Z M65,235 A10,10 0 1,1 85,235 A10,10 0 1,1 65,235 Z M120,205 A10,10 0 1,1 140,205 A10,10 0 1,1 120,205 Z" />
-            <!-- Light-blue candlestick chart & upward trend arrow -->
+                android:fillColor="#3069B8FF"
+                android:pathData="M45,60 A10,10 0 1,1 65,60 A10,10 0 1,1 45,60 Z M95,60 A10,10 0 1,1 115,60 A10,10 0 1,1 95,60 Z M145,60 A10,10 0 1,1 165,60 A10,10 0 1,1 145,60 Z M45,110 A10,10 0 1,1 65,110 A10,10 0 1,1 45,110 Z M95,110 A10,10 0 1,1 115,110 A10,10 0 1,1 95,110 Z M145,110 A10,10 0 1,1 165,110 A10,10 0 1,1 145,110 Z M45,160 A10,10 0 1,1 65,160 A10,10 0 1,1 45,160 Z M95,160 A10,10 0 1,1 115,160 A10,10 0 1,1 95,160 Z M45,210 A10,10 0 1,1 65,210 A10,10 0 1,1 45,210 Z" />
+            <!-- Top-right candlestick chart + upward trend arrow -->
             <path
                 android:fillColor="#262B85E8"
-                android:pathData="M760,340 L788,340 L788,480 L760,480 Z M830,270 L858,270 L858,460 L830,460 Z M900,210 L928,210 L928,430 L900,430 Z M970,150 L998,150 L998,390 L970,390 Z" />
+                android:pathData="M795,210 L820,210 L820,390 L795,390 Z M855,155 L880,155 L880,360 L855,360 Z M915,105 L940,105 L940,320 L915,320 Z M975,65 L1000,65 L1000,275 L975,275 Z" />
             <path
-                android:strokeColor="#4D1E78E8"
-                android:strokeWidth="8"
-                android:strokeLineCap="round"
-                android:pathData="M710,510 L990,230 L990,305 M990,230 L915,230" />
-            <!-- Multi-layer blue flowing waves at bottom -->
+                android:fillColor="#552A86F5"
+                android:pathData="M700,455 C820,425 910,335 995,220 L1020,248 L1045,155 L952,182 L978,204 C900,305 815,380 700,455 Z" />
+            <!-- Bottom subtle candlesticks -->
             <path
-                android:fillColor="#3366B2FF"
-                android:pathData="M0,1560 C260,1450 540,1680 1080,1510 L1080,1920 L0,1920 Z" />
+                android:fillColor="#242B85E8"
+                android:pathData="M560,1530 L585,1530 L585,1650 L560,1650 Z M620,1485 L645,1485 L645,1640 L620,1640 Z M680,1445 L705,1445 L705,1630 L680,1630 Z M740,1410 L765,1410 L765,1615 L740,1615 Z M800,1375 L825,1375 L825,1605 L800,1605 Z M860,1345 L885,1345 L885,1595 L860,1595 Z M920,1320 L945,1320 L945,1590 L920,1590 Z" />
+            <!-- Multi-layer blue flowing waves -->
             <path
-                android:fillColor="#881D78E8"
-                android:pathData="M0,1650 C320,1550 670,1780 1080,1620 L1080,1920 L0,1920 Z" />
+                android:fillColor="#4458B0FF"
+                android:pathData="M0,1550 C260,1450 560,1710 1080,1470 L1080,1920 L0,1920 Z" />
             <path
-                android:fillColor="#CC005CE6"
-                android:pathData="M0,1745 C360,1670 720,1850 1080,1725 L1080,1920 L0,1920 Z" />
+                android:fillColor="#991A78E8"
+                android:pathData="M0,1645 C310,1530 640,1800 1080,1585 L1080,1920 L0,1920 Z" />
+            <path
+                android:fillColor="#D90066EE"
+                android:pathData="M0,1725 C370,1640 720,1850 1080,1690 L1080,1920 L0,1920 Z" />
+            <path
+                android:fillColor="#88FFFFFF"
+                android:pathData="M0,1725 C370,1640 720,1850 1080,1690 L1080,1706 C720,1866 370,1656 0,1741 Z" />
         </vector>
     </item>
 </layer-list>
